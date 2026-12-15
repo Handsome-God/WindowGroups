@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 484" width="1080" height="484" role="img" aria-label="WindowGroups 项目组切换示意图">
+<title>窗口分组 · 选中第一组的月度数据</title>
+<style>text{font-family:"Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#f6f9ff;font-size:16px}.small{font-size:13px;fill:#bdcee1}.blue{fill:#78cbff}.bold{font-weight:700}</style>
+<rect width="1080" height="484" rx="15" fill="#182130"/>
+<text x="24" y="33" class="bold" style="font-size:20px">月度数据</text>
+<text x="1049" y="33" text-anchor="end" class="blue bold">第 1 组　2 / 3</text>
+<rect x="24" y="125" width="34" height="34" rx="4" fill="#72c9fa"/><text x="41" y="148" text-anchor="middle" class="bold" style="fill:#152334">1</text>
+<text x="73" y="148" class="blue bold">月度报告</text>
+<rect x="24" y="319" width="34" height="34" rx="4" fill="#33465b"/><text x="41" y="342" text-anchor="middle" class="bold">2</text><text x="73" y="342">网站开发</text>
+<g transform="translate(176 54)">
+<rect width="283" height="181" rx="8" fill="#273447" stroke="#3b4d63"/>
+<g transform="translate(7 7)"><rect width="269" height="125" fill="#dce6f2"/><path fill="#5273b4" d="M0 0H269V12H0z"/><rect x="64" y="19" width="140" height="106" fill="white"/><path stroke="#26456b" stroke-width="4" d="M80 33h53"/><path stroke="#c1cfe1" stroke-width="3" d="M80 47h108M80 56h102M80 65h108M80 74h60M80 90h105M80 99h98M80 108h99"/></g>
+<text x="11" y="153" class="">项目文稿</text>
+<text x="11" y="173" class="small">1　Word</text></g>
+<g transform="translate(474 54)">
+<rect width="283" height="181" rx="8" fill="#284669" stroke="#6bc6ff" stroke-width="3"/>
+<g transform="translate(7 7)"><rect width="269" height="125" fill="#f1faf7"/><path fill="#268766" d="M0 0H269V12H0z"/><path stroke="#d5e8e0" d="M0 28H269M0 44H269M0 60H269M0 76H269M0 92H269M0 108H269M35 12V125M70 12V125M105 12V125M140 12V125M175 12V125M210 12V125M245 12V125"/><rect x="54" y="23" width="169" height="90" rx="3" fill="white" stroke="#c7e0dc"/><path stroke="#71d7b7" stroke-width="12" d="M76 100V82M100 100V69M124 100V75M148 100V50M172 100V59M196 100V39"/><path fill="none" stroke="#14776e" stroke-width="3" d="M73 69l27-15 24 6 24-20 24 7 26-17"/></g>
+<text x="11" y="153" class="bold">月度数据</text>
+<text x="11" y="173" class="small">2　Excel</text></g>
+<g transform="translate(772 54)">
+<rect width="283" height="181" rx="8" fill="#273447" stroke="#3b4d63"/>
+<g transform="translate(7 7)"><rect width="269" height="125" fill="#fff"/><rect width="269" height="16" fill="#dfebf4"/><rect x="33" y="4" width="186" height="8" rx="4" fill="#fff"/><rect y="16" width="49" height="109" fill="#eff3f8"/><path stroke="#c4d2e3" stroke-width="3" d="M8 29h31M8 41h22M8 53h28M8 65h17M63 86h160M63 96h171M63 106h130"/><rect x="63" y="27" width="186" height="46" rx="2" fill="#cde5fe"/><path fill="#85b1e0" d="M63 73L122 43L169 73z"/><path fill="#5081c1" d="M137 73l55-37 57 37z"/><circle cx="151" cy="41" r="7" fill="#fff"/></g>
+<text x="11" y="153" class="">参考资料</text>
+<text x="11" y="173" class="small">3　Browser</text></g>
+<g transform="translate(176 248)">
+<rect width="283" height="181" rx="8" fill="#273447" stroke="#3b4d63"/>
+<g transform="translate(7 7)"><rect width="269" height="125" fill="#101926"/><rect width="59" height="125" fill="#1e2e43"/><path stroke="#557594" stroke-width="3" d="M9 15h42M16 27h27M16 39h31M9 51h41M16 63h28M16 75h34"/><path fill="none" stroke="#77c3ea" stroke-width="4" d="M74 22h45M74 46h68M100 70h48M85 94h53"/><path stroke="#eda983" stroke-width="4" d="M123 22h55M85 58h79M151 70h52M100 82h60M74 106h14"/><path stroke="#9d9dd5" stroke-width="4" d="M85 34h117M148 46h42M166 82h63M145 94h48"/></g>
+<text x="11" y="153" class="">代码编辑器</text>
+<text x="11" y="173" class="small">1　VS Code</text></g>
+<g transform="translate(474 248)">
+<rect width="283" height="181" rx="8" fill="#273447" stroke="#3b4d63"/>
+<g transform="translate(7 7)"><rect width="269" height="125" fill="#fbf6ea"/><path fill="#e1dcd0" d="M0 0H269V14H0z"/><rect x="29" y="4" width="192" height="6" rx="3" fill="#fff"/><circle cx="199" cy="70" r="42" fill="#f4b751"/><path d="M176 103l23-66 33 66z" fill="#a55143"/><path d="M152 103l29-43 24 43z" fill="#347e79"/><path stroke="#364344" stroke-width="7" d="M25 44h91M25 58h69"/><path stroke="#b5ada1" stroke-width="3" d="M25 72h85M25 79h80"/><rect x="25" y="90" width="53" height="13" rx="6" fill="#25766f"/></g>
+<text x="11" y="153" class="">网页预览</text>
+<text x="11" y="173" class="small">2　Browser</text></g>
+<text x="540" y="463" text-anchor="middle" style="fill:#c2d4eb">按组号轮换　·　反引号切换当前行　·　松开 Alt 或点击确认　·　Esc 取消</text>
+</svg>

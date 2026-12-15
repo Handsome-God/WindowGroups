@@ -1,0 +1,22 @@
+# Private window groups, aliases, shortcuts and migration archives
+groups*.xml*
+*.lnk
+*.zip
+*.log
+*.user
+*.suo
+.env*
+.vs/
+.vscode/
+
+# Local build products and private desktop test output
+*.exe
+*.pdb
+*.dll
+/src/WindowGroups.ico
+/checks-*/
+/dist/
+/bin/
+/obj/
+Thumbs.db
+Desktop.ini
